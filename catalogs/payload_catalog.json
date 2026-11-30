@@ -2,8 +2,12 @@
   "schema_version": 2,
   "app": "sendpp",
   "kind": "payloads",
-  "catalog_version": "2026-11-20",
+  "catalog_version": "2026-11-29",
   "items": [
+    {
+      "key": "payload-eef315072cc939a3",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+    },
     {
       "key": "payload-663744eea5886bab",
       "url": "https://github.com/ps4macedo/ps51360/releases/download/relapse-v1.5.1/Host-PSM-ReLapse-v1.5.1-instala-host-pt.elf"
@@ -85,7 +89,7 @@
     },
     {
       "key": "payload-e30ad3fadf8f327e",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf"
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf"
     },
     {
       "key": "payload-d906ed89b090f69a",
