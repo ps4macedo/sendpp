@@ -13,8 +13,8 @@
       "url": "https://github.com/ps4macedo/ps51360/releases/download/relapse-v1.6.0/Host-PSM-ReLapse-v1.6.0-instala-host-en.elf"
     },
     {
-      "key": "payload-eef315072cc939a3",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf"
+      "key": "payload-aa79b606372f543d",
+      "url": "https://github.com/ps4macedo/p2jb-relapse/releases/download/1.6.0/Y2JB_ReLapse_OFF-Line_theme.elf"
     },
     {
       "key": "payload-aa79b606372f542c",
@@ -42,6 +42,10 @@
     {
       "key": "payload-51aa5c5ddf0a5a0e",
       "url": "https://github.com/ps4macedo/sendpp/raw/refs/heads/main/payloads/Y2JB_RELAPSE_theme.elf"
+    },
+    {
+      "key": "payload-eef315072cc939a3",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf"
     },
     {
       "key": "payload-634f26ddcf709919",
