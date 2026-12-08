@@ -5,10 +5,6 @@
   "catalog_version": "2026-12-07",
   "items": [
     {
-      "key": "payload-eef315072cc939a3",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf"
-    },
-    {
       "key": "payload-663744eea5886bab",
       "url": "https://github.com/ps4macedo/ps51360/releases/download/relapse-v1.6.0/Host-PSM-ReLapse-v1.6.0-instala-host-pt.elf"
     },
@@ -17,8 +13,8 @@
       "url": "https://github.com/ps4macedo/ps51360/releases/download/relapse-v1.6.0/Host-PSM-ReLapse-v1.6.0-instala-host-en.elf"
     },
     {
-      "key": "payload-c916eaec44ecb8a8",
-      "url": "https://github.com/devchmod/TITAN-CORE/releases/download/v1.0.0/TITAN-CORE-v1.0.elf"
+      "key": "payload-eef315072cc939a3",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf"
     },
     {
       "key": "payload-aa79b606372f542c",
