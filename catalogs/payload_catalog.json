@@ -48,14 +48,6 @@
       "url": "https://github.com/ps4macedo/sendpp/blob/main/payloads/byepervisor_reborn.elf"
     },
     {
-      "key": "payload-18f32ec762678958",
-      "url": "https://github.com/nexgen999/PS5-Super-PLDMGR-Auto-Updater/raw/refs/heads/main/Internal/payloads/beta/a53_ppr/a53_ppr_install_fast_v15.09.elf"
-    },
-    {
-      "key": "payload-7e8eeb6abc70e2e6",
-      "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf"
-    },
-    {
       "key": "payload-4a89929fff98a324",
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip"
     },
@@ -70,14 +62,6 @@
     {
       "key": "payload-5d185382b495184f",
       "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-test1/ftpsrv-ps5.elf"
-    },
-    {
-      "key": "payload-8d7c33be4d3043f0",
-      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf"
-    },
-    {
-      "key": "payload-1e22ef5c502890e5",
-      "url": "https://github.com/nexgen999/PS5-Super-PLDMGR-Auto-Updater/raw/refs/heads/main/Internal/payloads/beta/Kstuff-NG/Kstuff-NG_v1.00.elf"
     },
     {
       "key": "payload-054d193e5b8b2450",
@@ -98,10 +82,6 @@
     {
       "key": "payload-8b88f4695af37dd4",
       "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf"
-    },
-    {
-      "key": "payload-28f76d01c67f649e",
-      "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf"
     },
     {
       "key": "payload-9754b98ac62977cc",
@@ -133,7 +113,7 @@
     },
     {
       "key": "payload-5e2ab37f585367a9",
-      "url": "https://github.com/earthonion/np-fake-signin/releases/download/1.1/np-fake-signin-ps5.elf"
+      "url": "https://github.com/ps4macedo/ps51360/raw/refs/heads/main/payloads/np-fake-signin-ps5-1.4.elf"
     },
     {
       "key": "payload-2bd9c59065900f9a",
