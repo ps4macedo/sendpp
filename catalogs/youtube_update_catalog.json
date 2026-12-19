@@ -2,12 +2,16 @@
   "schema_version": 2,
   "app": "sendpp",
   "kind": "youtube_updates",
-  "catalog_version": "2026-12-08",
+  "catalog_version": "2026-12-18",
   "items": [
     {
-      "key": "youtube-update-89c21935026e9300",
-      "url": "https://github.com/ps4macedo/p2jb-relapse/releases/download/1.6.0/BDJ-PSM-ReLapse-OFFLine-v1.iso.zip",
-      "name_override": "Y2JB RELAPSE AUTO PSM OFF-LINE"
+      "key": "youtube-update-3b7e3aa23f2e9eac",
+      "url": "https://github.com/ps4macedo/p2jb-relapse/releases/download/1.6.1/BDJ-PSM-ReLapse-OFFLine-v161.iso.zip"
+    },
+    {
+      "key": "youtube-update-409153b7b5830b33",
+      "url": "https://github.com/ps4macedo/p2jb-relapse/releases/download/1.6.1/BDJ-PSM-ReLapse-OFFLine-v160.iso.zip",
+      "name_override": "BDJ PSM ReLapse OFFLine v1.6.0"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "app": "sendpp",
   "kind": "payloads",
-  "catalog_version": "2026-12-07",
+  "catalog_version": "2026-12-18",
   "items": [
     {
       "key": "payload-663744eea5886bab",
@@ -14,7 +14,7 @@
     },
     {
       "key": "payload-aa79b606372f543d",
-      "url": "https://github.com/ps4macedo/p2jb-relapse/releases/download/1.6.0/Y2JB_ReLapse_OFF-Line_theme.elf"
+      "url": "https://github.com/ps4macedo/p2jb-relapse/releases/download/1.6.1/Y2JB_ReLapse_OFF-Line_theme.elf"
     },
     {
       "key": "payload-aa79b606372f542c",
@@ -45,7 +45,7 @@
     },
     {
       "key": "payload-eef315072cc939a3",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf"
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf"
     },
     {
       "key": "payload-634f26ddcf709919",
@@ -61,7 +61,7 @@
     },
     {
       "key": "payload-ef705b777ce4b355",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf"
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf"
     },
     {
       "key": "payload-5d185382b495184f",
@@ -85,7 +85,7 @@
     },
     {
       "key": "payload-8b88f4695af37dd4",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf"
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf"
     },
     {
       "key": "payload-9754b98ac62977cc",
